@@ -427,47 +427,48 @@ function showToast(msg, kind) {
   showToast._tid = setTimeout(() => t.classList.remove('show'), 2400);
 }
 
-/* ── Cloud sync ────────────────────────────────────────────── */
-function isCloudConfigured() {
-  const c = MENU.admin.cloud;
-  return c && c.provider === 'jsonbin' && c.jsonbinId && c.jsonbinKey;
-}
-/* JSONBin accepts X-Access-Key OR X-Master-Key but not both at once.
-   Try Access Key first (scoped, what most users create), fall back to
-   Master Key on 401. */
-async function jsonbinFetch(url, opts) {
-  const k = MENU.admin.cloud.jsonbinKey;
-  if (!k) return fetch(url, opts);
-  const base = opts || {};
-  let r = await fetch(url, { ...base, headers: { ...(base.headers || {}), 'X-Access-Key': k } });
-  if (r.status === 401) {
-    r = await fetch(url, { ...base, headers: { ...(base.headers || {}), 'X-Master-Key': k } });
-  }
-  return r;
-}
+/* ── Cloud sync ──────────────────────────────────────────────
+   Menu state lives in state.json in the GitHub repo.
+   Admin reads/writes it through the Cloudflare Worker (which holds
+   the GitHub token). Customers read state.json from GitHub Pages.
+   The old JSONBin settings in menu.js are only used once, to import
+   existing data if state.json doesn't exist yet. */
+function isCloudConfigured() { return !!PHOTO_WORKER_URL; }
+function workerUrl(path) { return PHOTO_WORKER_URL.replace(/\/+$/, '') + path; }
+
 async function fetchCloud() {
-  const c = MENU.admin.cloud;
-  const url = `https://api.jsonbin.io/v3/b/${c.jsonbinId}/latest`;
-  const r = await jsonbinFetch(url, { cache: 'no-store' });
-  if (!r.ok) {
-    const text = await r.text().catch(() => '');
-    throw new Error('JSONBin fetch failed: ' + r.status + ' ' + text);
+  const r = await fetch(workerUrl('/state'), { cache: 'no-store' });
+  if (r.status === 404) {
+    const legacy = await fetchLegacyJsonbin();
+    if (legacy) { fetchCloud.imported = true; return legacy; }
+    return {};
   }
-  const j = await r.json();
-  return (j && j.record && typeof j.record === 'object') ? j.record : {};
+  const j = await r.json().catch(() => ({}));
+  if (!r.ok || !j.ok) throw new Error('Load failed: ' + (j.error || r.status));
+  return j.state || {};
 }
 async function pushCloud(data) {
-  const c = MENU.admin.cloud;
-  const url = `https://api.jsonbin.io/v3/b/${c.jsonbinId}`;
-  const r = await jsonbinFetch(url, {
-    method: 'PUT',
+  const r = await fetch(workerUrl('/state'), {
+    method: 'POST',
     headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify(data),
+    body: JSON.stringify({ password: getAdminPassword(), state: data }),
   });
-  if (!r.ok) {
-    const text = await r.text().catch(() => '');
-    throw new Error('JSONBin save failed: ' + r.status + ' ' + text);
-  }
+  const j = await r.json().catch(() => ({}));
+  if (!r.ok || !j.ok) throw new Error(j.error || ('HTTP ' + r.status));
+}
+
+/* One-time import from the old JSONBin bin (if still set in menu.js). */
+async function fetchLegacyJsonbin() {
+  const c = MENU.admin.cloud;
+  if (!(c && c.provider === 'jsonbin' && c.jsonbinId && c.jsonbinKey)) return null;
+  const url = `https://api.jsonbin.io/v3/b/${c.jsonbinId}/latest`;
+  try {
+    let r = await fetch(url, { cache: 'no-store', headers: { 'X-Master-Key': c.jsonbinKey } });
+    if (r.status === 401) r = await fetch(url, { cache: 'no-store', headers: { 'X-Access-Key': c.jsonbinKey } });
+    if (!r.ok) return null;
+    const j = await r.json();
+    return (j && j.record && typeof j.record === 'object') ? j.record : null;
+  } catch (e) { return null; }
 }
 
 function normalizeState(raw) {
@@ -1032,7 +1033,7 @@ function wireUpAdmin() {
       savedState = deepClone(state);
       dirty = false;
       updateBars();
-      showToast(isCloudConfigured() ? 'Saved & synced' : 'Saved (this device)');
+      showToast(isCloudConfigured() ? 'Saved — customers see it in ~1–2 min' : 'Saved (this device)');
     } catch (e) {
       console.error(e);
       showToast('Save failed: ' + e.message, 'error');
@@ -1152,7 +1153,13 @@ async function mountAdmin() {
   state = await loadState();
   savedState = deepClone(state);
   dirty = false;
+  if (fetchCloud.imported) {
+    // First run after switching off JSONBin: data was imported but not saved yet.
+    savedState = { version: 4, hidden: {}, overrides: {}, added: [], order: {} };
+    dirty = !isEqual(state, savedState);
+  }
   renderAdmin();
+  if (fetchCloud.imported) showToast('Imported from JSONBin — press Save to move it to GitHub');
 }
 
 (function init() {
