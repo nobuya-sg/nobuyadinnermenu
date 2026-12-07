@@ -1,0 +1,966 @@
+{
+  "version": 4,
+  "hidden": {
+    "sake-10": true,
+    "sake-9": true,
+    "sake-8": true,
+    "yaki-soba": true,
+    "new-mremxgvb": true,
+    "yaki-nasu": true,
+    "new-mq0mk2n8": true,
+    "new-mssq03ac": true,
+    "new-mt879fhq": true,
+    "new-mtcnd5ur": true,
+    "new-mtsfg9xq": true,
+    "new-mu2f992u": true,
+    "new-mugpvqzy": true,
+    "new-mtsfcjox": true,
+    "new-mu6p6wsv": true,
+    "new-muwfuw7y": true,
+    "new-mt6mqy3g": true,
+    "new-mtif665a": true,
+    "new-mv0plh0h": true,
+    "new-mrd9fl5q": true,
+    "new-mr4o3hcu": true,
+    "lobster-maki": true,
+    "new-mr0dsfcw": true,
+    "new-mvqif2qn": true,
+    "new-mvuqegyp": true,
+    "new-mvxhnsbw": true,
+    "new-mw0dpqjh": true,
+    "new-mq0mxcpe": true,
+    "new-mvm573rp": true,
+    "new-mt877wus": true,
+    "new-muqpi6ip": true,
+    "new-mqah5vnp": true,
+    "new-mvardy79": true,
+    "new-mtv9en41": true,
+    "new-mweps8ze": true,
+    "new-mumfyz79": true,
+    "new-mv0pnv6k": true,
+    "new-mwvvq60m": true,
+    "new-mqahru0y": true,
+    "new-mwoonqe5": true,
+    "new-mremn9b2": true,
+    "new-mqja4b7b": true,
+    "new-mpqmpl6j": true,
+    "new-mtqzjja3": true,
+    "iburi-gakko": true,
+    "new-mx4gho4y": true,
+    "new-muwfxn8q": true,
+    "potato-cheese": true,
+    "avocado-salad": true,
+    "new-mt2nlxbt": true
+  },
+  "overrides": {
+    "potato-cheese": {
+      "en": "Potato Cheese Yaki"
+    },
+    "hijiki": {
+      "price": "5"
+    },
+    "kani-croquette": {
+      "image": "Pictures/kani-croquette-2026-06-18_09-14-33.png"
+    },
+    "gyu-don": {
+      "image": "Pictures/gyu-don-2026-06-18_09-16-26.png"
+    },
+    "ika-yaki": {
+      "jp": "イカ焼き",
+      "image": "Pictures/ika-yaki-2026-07-22_07-47-56.png"
+    },
+    "nira-moyashi": {
+      "image": "Pictures/nira-moyashi-2026-07-22_07-48-37.png"
+    },
+    "tamago": {
+      "image": "Pictures/tamago-2026-07-23_08-50-16.png",
+      "price": "6"
+    },
+    "age-nasu": {
+      "image": "Pictures/age-nasu-2026-07-23_08-50-39.png"
+    },
+    "ohitashi": {
+      "image": "Pictures/ohitashi-2026-07-23_08-51-06.png"
+    },
+    "sake-1": {
+      "en": "AOMANEKITSUNE",
+      "jp": "玉乃光 純米吟醸　青まね　きつね",
+      "desc": "Well balanced, Slightly dry\nJunmai Ginjyo・RPR 60%・Kyoto・+3.5"
+    },
+    "sake-2": {
+      "en": "SENCHUU-HASSAKU",
+      "jp": "船中八策　純米　高知 高岡",
+      "desc": "Clean and Very dry\nTokubetsu Junmai・Kochi・SMV +8・Yamada Nishiki, Gohyakumangoku",
+      "prices": [
+        {
+          "size": "120ml",
+          "price": "20"
+        },
+        {
+          "size": "180ml",
+          "price": "30"
+        },
+        {
+          "size": "360ml",
+          "price": "55"
+        },
+        {
+          "size": "720ml",
+          "price": "98"
+        }
+      ]
+    },
+    "sake-3": {
+      "en": "KINOENE",
+      "jp": "東洋美人　純米吟醸　大辛口　山口 萩",
+      "desc": "Nama Genshu, Delicious rice flavor\nJunmai ・RPR 68%・Chiba・SMV +8・Gohyakumangoku",
+      "prices": [
+        {
+          "size": "120ml",
+          "price": "20"
+        },
+        {
+          "size": "180ml",
+          "price": "30"
+        },
+        {
+          "size": "360ml",
+          "price": "55"
+        },
+        {
+          "size": "720ml",
+          "price": "98"
+        }
+      ]
+    },
+    "sake-4": {
+      "en": "YAMAMOTO PURE BLACK",
+      "jp": "山本　純米吟醸　\"Pure Black\"　秋田",
+      "desc": "Fresh and Rich Flavor\nJunmai Ginjo・RPR 50%・Akita・SMV +3・Akita Sakekomachi",
+      "prices": [
+        {
+          "size": "120ml",
+          "price": "22"
+        },
+        {
+          "size": "180ml",
+          "price": "32"
+        },
+        {
+          "size": "360ml",
+          "price": "58"
+        },
+        {
+          "size": "720ml",
+          "price": "108"
+        }
+      ]
+    },
+    "sake-5": {
+      "en": "BINGAKOI",
+      "jp": "嘉美心  純米大吟醸  瓶囲い 岡山",
+      "desc": "Savoury rice flavours, Gentle acidity\nJunmai Daiginjo・RPR 50%・Okayama・SMV -1",
+      "prices": [
+        {
+          "size": "120ml",
+          "price": "22"
+        },
+        {
+          "size": "180ml",
+          "price": "32"
+        },
+        {
+          "size": "360ml",
+          "price": "58"
+        },
+        {
+          "size": "720ml",
+          "price": "108"
+        }
+      ]
+    },
+    "sake-6": {
+      "en": "KUHEIJI",
+      "jp": "醸し人九平次　純米大吟醸　愛知 名古屋",
+      "desc": "Complex flavour yet Fresh & Clean\nJunmai Daiginjyo・RPR 50%・Aichi・SMV +0",
+      "prices": [
+        {
+          "size": "120ml",
+          "price": "25"
+        },
+        {
+          "size": "180ml",
+          "price": "35"
+        },
+        {
+          "size": "360ml",
+          "price": "62"
+        },
+        {
+          "size": "720ml",
+          "price": "118"
+        }
+      ]
+    },
+    "sashimi-mori": {
+      "image": "Pictures/sashimi-mori-2026-09-22_08-22-33.png",
+      "jp": "刺身4種盛り（鮪、サーモン、はまち、 ホタテ）"
+    },
+    "salmon-ikura-don": {
+      "desc": "Salmon Sashimi and Ikura with Rice in a Bowl\n"
+    },
+    "sake-7": {
+      "en": "TOUYOU-BIJIN",
+      "jp": "東洋美人　純米吟醸　大辛口　山口・萩",
+      "desc": "Despite high SMV, Very well balanced and Clean\nJunmai Ginjo・RPR 55%・Yamaguchi・Yamadanishiki",
+      "prices": [
+        {
+          "size": "120ml",
+          "price": "22"
+        },
+        {
+          "size": "180ml",
+          "price": "32"
+        },
+        {
+          "size": "360ml",
+          "price": "58"
+        },
+        {
+          "size": "720ml",
+          "price": "108"
+        }
+      ],
+      "image": "Pictures/sake-7-2026-11-25_08-53-02.png"
+    },
+    "salmon-sashimi": {
+      "desc": "Salmon Sashimi ( 5 Slices)"
+    },
+    "maguro-don": {
+      "price": "19"
+    },
+    "shouchu": {
+      "price": "10 ",
+      "sizes": "Glass"
+    },
+    "una-juu": {
+      "price": "25"
+    },
+    "ocha-zuke": {
+      "price": "9"
+    }
+  },
+  "added": [
+    {
+      "id": "new-mpqmpl6j",
+      "sectionId": "grilled",
+      "en": "Hokke Hiraki",
+      "jp": "ほっけ開き",
+      "desc": "Salt Grilled Atka Mackerel",
+      "price": "20",
+      "image": "Pictures/new-mpp7pg8k-2026-05-28_08-11-04.png"
+    },
+    {
+      "id": "new-mq0mk2n8",
+      "sectionId": "sashimi",
+      "kind": "dish",
+      "en": "Hirame Usuzukuri",
+      "jp": "ヒラメ薄造り",
+      "desc": "Flounder Sashimi with Ponzu sauce",
+      "price": "18",
+      "image": "Pictures/new-mq0mk2n8-2026-06-05_08-50-00.png"
+    },
+    {
+      "id": "new-mq0mxcpe",
+      "sectionId": "souzai",
+      "kind": "dish",
+      "en": "Suji Ni",
+      "jp": "牛筋煮込み",
+      "desc": "Miso Braised Beef Tendon\n",
+      "price": "9",
+      "image": "Pictures/new-mq0mxcpe-2026-06-05_08-02-33.png"
+    },
+    {
+      "id": "new-mqah5vnp",
+      "sectionId": "souzai",
+      "kind": "dish",
+      "en": "Sunagimo",
+      "jp": "砂肝とハツ煮",
+      "desc": "Soy Braised Chicken Gizzard and Heart\n",
+      "price": "7",
+      "image": "Pictures/new-mqah5vnp-2026-06-12_05-17-44.png"
+    },
+    {
+      "id": "new-mqah9g0p",
+      "sectionId": "grilled",
+      "kind": "dish",
+      "en": "Kama Kashira",
+      "jp": "カマと頭セット",
+      "desc": "Salt Grilled Yellowtail Cheek and Head",
+      "price": "39",
+      "image": "Pictures/new-mqah9g0p-2026-06-12_05-22-09.png"
+    },
+    {
+      "id": "new-mqahru0y",
+      "sectionId": "souzai",
+      "kind": "dish",
+      "en": "Tori Liver",
+      "jp": "鶏レバー生姜煮",
+      "desc": "Soy Braised Chicken Liver",
+      "price": "7",
+      "image": "Pictures/new-mqahru0y-2026-06-12_05-34-39.png"
+    },
+    {
+      "id": "new-mqja4b7b",
+      "sectionId": "grilled",
+      "kind": "dish",
+      "en": "Hamachi Kama",
+      "jp": "はまちカマ焼き",
+      "desc": "Salt Grilled Yellowtail Cheek",
+      "price": "25",
+      "image": "Pictures/new-mqja4b7b-2026-06-18_09-15-12.png"
+    },
+    {
+      "id": "new-mqqdzbl7",
+      "sectionId": "grilled",
+      "kind": "dish",
+      "en": "Shake Harasu",
+      "jp": "鮭はらす焼き",
+      "desc": "Salt Grilled Salmon Belly",
+      "price": "26",
+      "image": "Pictures/new-mqqdzbl7-2026-06-23_08-36-54.png"
+    },
+    {
+      "id": "new-mqqe0qbb",
+      "sectionId": "fried",
+      "kind": "dish",
+      "en": "Maguro Fry",
+      "jp": "マグロフライ",
+      "desc": "Deep Fried Tuna Sticks",
+      "price": "8",
+      "image": "Pictures/new-mqqe0qbb-2026-06-30_08-33-56.png"
+    },
+    {
+      "id": "new-mqqe9pkj",
+      "sectionId": "souzai",
+      "kind": "dish",
+      "en": "Chawan-Mushi",
+      "jp": "茶碗蒸し",
+      "desc": "Steamed Egg Custard",
+      "price": "5",
+      "image": "Pictures/new-mqqe9pkj-2026-06-24_08-48-50.png"
+    },
+    {
+      "id": "new-mqqeainv",
+      "sectionId": "souzai",
+      "kind": "dish",
+      "en": "Ton-Jiru",
+      "jp": "豚汁",
+      "desc": "Pork and Vegetable Miso Soup",
+      "price": "7",
+      "image": "Pictures/new-mqqeainv-2026-07-23_08-51-29.png"
+    },
+    {
+      "id": "new-mr0dsfcw",
+      "sectionId": "sashimi",
+      "kind": "dish",
+      "en": "Shima Aji Sashimi",
+      "jp": "しまあじ刺身",
+      "desc": "Amber Jack Sashimi\n",
+      "price": "15",
+      "image": "Pictures/new-mr0dsfcw-2026-08-27_08-41-48.png"
+    },
+    {
+      "id": "new-mr4o3hcu",
+      "sectionId": "sashimi",
+      "kind": "dish",
+      "en": "Hirame Konbujime",
+      "jp": "平目昆布締め",
+      "desc": "KONBU Flavoured Flounder Sashimi \n",
+      "price": "18",
+      "image": "Pictures/new-mr4o3hcu-2026-07-03_08-28-42.png"
+    },
+    {
+      "id": "new-mrd9fl5q",
+      "sectionId": "souzai",
+      "kind": "dish",
+      "en": "Mabo Doufu",
+      "jp": "麻婆豆腐",
+      "desc": "Silken Tofu and Ground Pork\n",
+      "price": "6",
+      "image": "Pictures/new-mrd9fl5q-2026-07-09_08-46-49.png"
+    },
+    {
+      "id": "new-mremn9b2",
+      "sectionId": "souzai",
+      "kind": "dish",
+      "en": "Buta Kakuni",
+      "jp": "豚角煮",
+      "desc": "Soy Braised Pork Belly",
+      "price": "7",
+      "image": "Pictures/new-mremn9b2-2026-07-10_08-37-15.png"
+    },
+    {
+      "id": "new-mremxgvb",
+      "sectionId": "souzai",
+      "kind": "dish",
+      "en": "Maguro Kakuni\t",
+      "jp": "鮪角煮",
+      "desc": "Soy Braised Square Cut Tuna",
+      "price": "6",
+      "image": "Pictures/new-mremxgvb-2026-07-10_08-37-43.png"
+    },
+    {
+      "id": "new-mrx9o9le",
+      "sectionId": "grilled",
+      "kind": "dish",
+      "en": "Shake Kashira",
+      "jp": "鮭かしら焼き",
+      "desc": "Salt Grilled Salmon Head and Collar\n",
+      "price": "18",
+      "image": "Pictures/new-mrx9o9le-2026-07-23_08-49-22.png"
+    },
+    {
+      "id": "new-mrx9oy3v",
+      "sectionId": "grilled",
+      "kind": "dish",
+      "en": "Shake Hone",
+      "jp": "鮭骨焼き",
+      "desc": "Salt Grilled Salmon Bone\n",
+      "price": "10",
+      "image": "Pictures/new-mrx9oy3v-2026-07-23_08-49-50.png"
+    },
+    {
+      "id": "new-mssq03ac",
+      "sectionId": "sashimi",
+      "kind": "dish",
+      "en": "Negi Toro",
+      "jp": "ねぎトロ刺身",
+      "desc": "Chopped Tuna Belly",
+      "price": "16",
+      "image": "Pictures/new-mssq03ac-2026-08-14_09-05-25.png"
+    },
+    {
+      "id": "new-mt2nlxbt",
+      "sectionId": "fried",
+      "kind": "dish",
+      "en": "Shiromi Tempura",
+      "jp": "白身魚と大葉の天ぷら",
+      "desc": "White Fish Tempura\n",
+      "price": "9",
+      "image": "Pictures/new-mt2nlxbt-2026-10-24_02-53-23.png"
+    },
+    {
+      "id": "new-mt6mqy3g",
+      "sectionId": "grilled",
+      "kind": "dish",
+      "en": "Hata Shio-Yaki",
+      "jp": "アオハタ塩焼き",
+      "desc": "Salt Grilled Grouper (Whole Fish)\n\n",
+      "price": "25",
+      "image": "Pictures/new-mt6mqy3g-2026-09-04_07-32-56.png"
+    },
+    {
+      "id": "new-mt877wus",
+      "sectionId": "grilled",
+      "kind": "dish",
+      "en": "Kuromebaru Shio-Yaki",
+      "jp": "黒メバル塩焼き",
+      "desc": "Salt Grilled Darkbanded Rockfish (Whole Fish)\n",
+      "price": "26",
+      "image": "Pictures/new-mt877wus-2026-10-02_08-33-44.png"
+    },
+    {
+      "id": "new-mt879fhq",
+      "sectionId": "grilled",
+      "kind": "dish",
+      "en": "Renkodai Shio-Yaki",
+      "jp": "連子鯛塩焼き",
+      "desc": "Salt Grilled Yellowback Sea Bream (Whole Fish)\n",
+      "price": "30",
+      "image": "Pictures/new-mt879fhq-2026-09-01_08-11-00.png"
+    },
+    {
+      "id": "new-mtcnd5ur",
+      "sectionId": "sashimi",
+      "kind": "dish",
+      "en": "Sanma Sashimi",
+      "jp": "さんま刺身",
+      "desc": "Pacific Saury Sashimi (Whole Fish)\n（Photos are for reference only）",
+      "price": "32",
+      "image": "Pictures/new-mtcnd5ur-2026-08-28_07-55-19.png"
+    },
+    {
+      "id": "new-mtif665a",
+      "sectionId": "grilled",
+      "kind": "dish",
+      "en": "Sanma Shio-Yaki",
+      "jp": "秋刀魚の塩焼き",
+      "desc": "Salt Grilled Pacific Saury\n",
+      "price": "26",
+      "image": "Pictures/new-mtif665a-2026-09-01_08-47-58.png"
+    },
+    {
+      "id": "new-mtqzjja3",
+      "sectionId": "grilled",
+      "kind": "dish",
+      "en": "Yaki Onigiri",
+      "jp": "焼きおにぎり",
+      "desc": "Grilled rice ball glazed with garlic soy sauce\n",
+      "price": "7",
+      "image": "Pictures/new-mtqzjja3-2026-09-07_09-35-35.png"
+    },
+    {
+      "id": "new-mtsfcjox",
+      "sectionId": "sashimi",
+      "kind": "dish",
+      "en": "Tobiuo Sashimi",
+      "jp": "とびうお刺身",
+      "desc": "Flying Fish Sashimi (Whole Fish)\n",
+      "price": "30",
+      "image": "Pictures/new-mtsfcjox-2026-09-10_18-25-12.png"
+    },
+    {
+      "id": "new-mtsfg9xq",
+      "sectionId": "grilled",
+      "kind": "dish",
+      "en": "Tobiuo Shio-Yaki",
+      "jp": "トビウオ塩焼き",
+      "desc": "Salt Grilled Flying Fish (Whole Fish)\n",
+      "price": "26",
+      "image": "Pictures/new-mtsfg9xq-2026-09-10_08-39-25.png"
+    },
+    {
+      "id": "new-mtv9en41",
+      "sectionId": "grilled",
+      "kind": "dish",
+      "en": "Kasago Shio-Yaki",
+      "jp": "オニカサゴ塩焼き",
+      "desc": "Salt Grilled Scorpion Fish (Whole Fish)\n",
+      "price": "26",
+      "image": "Pictures/new-mtv9en41-2026-10-02_08-32-59.png"
+    },
+    {
+      "id": "new-mtv9i974",
+      "sectionId": "grilled",
+      "kind": "dish",
+      "en": "Houbou Shio-Yaki",
+      "jp": "ほうぼう塩焼き）",
+      "desc": "Salt Grilled Red Gurnard (Whole Fish)\n",
+      "price": "30",
+      "image": "Pictures/new-mtv9i974-2026-09-10_08-41-13.png"
+    },
+    {
+      "id": "new-mu2f992u",
+      "sectionId": "grilled",
+      "kind": "dish",
+      "en": "Kuro-Mutsu Yaki",
+      "jp": "黒ムツ塩焼き",
+      "desc": "Salt Grilled Blue Fish (Whole Fish) \n",
+      "price": "26",
+      "image": "Pictures/new-mu2f992u-2026-09-16_08-26-15.png"
+    },
+    {
+      "id": "new-mu6p6wsv",
+      "sectionId": "sashimi",
+      "kind": "dish",
+      "en": "Sanma Tataki",
+      "jp": "サンマたたき",
+      "desc": "Minced Sanma with ginger and spring onion\n",
+      "price": "26",
+      "image": "Pictures/new-mu6p6wsv-2026-09-18_08-52-26.png"
+    },
+    {
+      "id": "new-mugpvpxn",
+      "sectionId": "grilled",
+      "kind": "dish",
+      "en": "Isaki Shio-Yaki",
+      "jp": "いさき塩焼き",
+      "desc": "Salt Grilled Chicken Grunt (Whole Fish)\n",
+      "price": "24",
+      "image": "Pictures/new-mugpvpxn-2026-09-26_08-55-07.png"
+    },
+    {
+      "id": "new-mugpvqzy",
+      "sectionId": "grilled",
+      "kind": "dish",
+      "en": "Shokko Shio-Yaki",
+      "jp": "ショッコ塩焼き",
+      "desc": "Salt Grilled Baby Amberjack (Whole Fish)\n",
+      "price": "30",
+      "image": "Pictures/new-mugpvqzy-2026-09-26_08-55-39.png"
+    },
+    {
+      "id": "new-mumfyz79",
+      "sectionId": "grilled",
+      "kind": "dish",
+      "en": "Kasago Shio-Yaki",
+      "jp": "ユメカサゴ",
+      "desc": "Salt Grilled Scorpion Fish (Whole Fish)\n",
+      "price": "26",
+      "image": "Pictures/new-mumfyz79-2026-09-29_09-03-00.png"
+    },
+    {
+      "id": "new-muqpi6ip",
+      "sectionId": "grilled",
+      "kind": "dish",
+      "en": "Chidai Shio-Yaki",
+      "jp": "チダイ塩焼き",
+      "desc": "Salt Grilled Crimson Sea Bream （Whole Fish）",
+      "price": "33",
+      "image": "Pictures/new-muqpi6ip-2026-10-02_08-35-27.png"
+    },
+    {
+      "id": "new-muwfuw7y",
+      "sectionId": "sashimi",
+      "kind": "dish",
+      "en": "Kodai Sashimi",
+      "jp": "鯛昆布〆刺身",
+      "desc": "Kodai Sashimi prepared with Yubiki \n",
+      "price": "15",
+      "image": "Pictures/new-muwfuw7y-2026-10-06_09-14-23.png"
+    },
+    {
+      "id": "new-muwfxn8q",
+      "sectionId": "grilled",
+      "kind": "dish",
+      "en": "Kodai Shio-Yaki",
+      "jp": "鯛塩焼き",
+      "desc": "Salt Grilled Young Sea Bream (Whole Fish)\n",
+      "price": "25",
+      "image": "Pictures/new-muwfxn8q-2026-10-06_09-13-34.png"
+    },
+    {
+      "id": "new-mv0plh0h",
+      "sectionId": "sashimi",
+      "kind": "dish",
+      "en": "Sanma Aburi",
+      "jp": "サンマ炙り",
+      "desc": "Lightly Seared Sanma Sashimi\n",
+      "price": "26",
+      "image": "Pictures/new-mv0plh0h-2026-10-09_09-56-56.png"
+    },
+    {
+      "id": "new-mv0pnv6k",
+      "sectionId": "grilled",
+      "kind": "dish",
+      "en": "Mejina Shio-Yaki",
+      "jp": "めじな塩焼き",
+      "desc": "Salt Grilled Mejina Blackfish (Whole Fish)\n\n",
+      "price": "28",
+      "image": "Pictures/new-mv0pnv6k-2026-10-23_09-29-48.png"
+    },
+    {
+      "id": "new-mvardy79",
+      "sectionId": "grilled",
+      "kind": "dish",
+      "en": "Mebaru Shio-Yaki",
+      "jp": "メバル塩焼き",
+      "desc": "Salt Grilled Rockfish (Whole Fish)\n",
+      "price": "24",
+      "image": "Pictures/new-mvardy79-2026-10-16_09-24-55.png"
+    },
+    {
+      "id": "new-mvjb01fm",
+      "sectionId": "souzai",
+      "kind": "dish",
+      "en": "Teriyaki Chicken",
+      "jp": "鶏の照り焼き",
+      "desc": "Teriyaki Chicken Thigh\n",
+      "price": "6",
+      "image": "Pictures/new-mvjb01fm-2026-11-19_08-56-14.png"
+    },
+    {
+      "id": "new-mvm573rp",
+      "sectionId": "sashimi",
+      "kind": "dish",
+      "en": "Goma Tofu",
+      "jp": "胡麻豆腐",
+      "desc": "Handmade Sesame Curd\n",
+      "price": "8",
+      "image": "Pictures/new-mvm573rp-2026-10-24_08-46-29.png"
+    },
+    {
+      "id": "new-mvqif2qn",
+      "sectionId": "grilled",
+      "kind": "dish",
+      "en": "Ebi Shio-Yaki ",
+      "jp": "海老の塩焼き",
+      "desc": "Salt Grilled Tiger prawns ",
+      "price": "9",
+      "image": "Pictures/new-mvqif2qn-2026-10-27_09-56-43.png"
+    },
+    {
+      "id": "new-mvuqegyp",
+      "sectionId": "grilled",
+      "kind": "dish",
+      "en": "Shima Zoi Shio-Yaki",
+      "jp": "しまぞい",
+      "desc": "Salt Grilled Threestripe Rockfish\n",
+      "price": "28",
+      "image": "Pictures/new-mvuqegyp-2026-10-30_09-40-43.png"
+    },
+    {
+      "id": "new-mvus213s",
+      "sectionId": "sashimi",
+      "kind": "dish",
+      "en": "Shirako Ponzu",
+      "jp": "白子ポン酢",
+      "desc": "Cod Milt with Soy Vinegar\n",
+      "price": "16",
+      "image": "Pictures/new-mvus213s-2026-10-30_09-39-49.png"
+    },
+    {
+      "id": "new-mvxhnsbw",
+      "sectionId": "souzai",
+      "kind": "dish",
+      "en": "NIKU-DOUFU",
+      "jp": "肉豆腐",
+      "desc": "Soy Braised Beef and Tofu\n",
+      "price": "7",
+      "image": ""
+    },
+    {
+      "id": "new-mw0dpqjh",
+      "sectionId": "souzai",
+      "kind": "dish",
+      "en": "BROCCOLI SALAD",
+      "jp": "ブロッコリーとツナマヨサラダ",
+      "desc": "Broccoli and Tuna Flake Salad\n",
+      "price": "6",
+      "image": "Pictures/new-mw0dpqjh-2026-11-03_07-47-57.png"
+    },
+    {
+      "id": "new-mw3bcxsj",
+      "sectionId": "sashimi",
+      "kind": "dish",
+      "en": "Shirako Tempura",
+      "jp": "白子天ぷら",
+      "desc": "Cod Milt Tempura\n",
+      "price": "16",
+      "image": "Pictures/new-mw3bcxsj-2026-11-21_08-24-25.png"
+    },
+    {
+      "id": "new-mweps8ze",
+      "sectionId": "grilled",
+      "kind": "dish",
+      "en": "Takanohadai Yaki",
+      "jp": "タカノハダイ塩焼き",
+      "desc": "Salt Grilled Morwong (Whole Fish)\n",
+      "price": "32",
+      "image": "Pictures/new-mweps8ze-2026-11-21_08-26-01.png"
+    },
+    {
+      "id": "new-mwoonqe5",
+      "sectionId": "chinmi",
+      "kind": "dish",
+      "en": "Horenso Gomaae",
+      "jp": "ほうれん草の胡麻和え",
+      "desc": "Spinach with Sesame Miso sauce\n*contains peanuts",
+      "price": "8",
+      "image": "Pictures/new-mwoonqe5-2026-11-20_08-09-06.png"
+    },
+    {
+      "id": "new-mwvvq60m",
+      "sectionId": "grilled",
+      "kind": "dish",
+      "en": "Nizadai Shio-Yaki",
+      "jp": "ニザダイの塩焼き",
+      "desc": "Salt Grilled Scalpel Sawtail Fish (Whole Fish)\n",
+      "price": "25",
+      "image": "Pictures/new-mwvvq60m-2026-11-25_08-50-51.png"
+    },
+    {
+      "id": "new-mx4gho4y",
+      "sectionId": "grilled",
+      "kind": "dish",
+      "en": "Medai Shio-Yaki",
+      "jp": "メダイの塩焼き",
+      "desc": "Salt Grilled Pacific Barrel Fish (Whole Fish)\n",
+      "price": "35",
+      "image": "Pictures/new-mx4gho4y-2026-12-01_11-19-05.png"
+    },
+    {
+      "id": "new-mx8pdhnh",
+      "sectionId": "sashimi",
+      "kind": "dish",
+      "en": "Salmon Gravlax ",
+      "jp": "サーモンのグラブラックス",
+      "desc": "Salmon Gravlax with Shiso\n",
+      "price": "15",
+      "image": "Pictures/new-mx8pdhnh-2026-12-04_08-32-52.png"
+    },
+    {
+      "id": "new-mx8pfowo",
+      "sectionId": "favourites",
+      "kind": "dish",
+      "en": "Gravlax Salad ",
+      "jp": "グラブラックスサラダ",
+      "desc": "Salmon Gravlax Salad with Avocado\n",
+      "price": "15",
+      "image": "Pictures/new-mx8pfowo-2026-12-04_08-31-52.png"
+    },
+    {
+      "id": "new-mx8phpfm",
+      "sectionId": "grilled",
+      "kind": "dish",
+      "en": "Masoi Shio-Yaki",
+      "jp": "マゾイの塩焼き",
+      "desc": "Salt Grilled Fox Jacopever Fish (Whole Fish)\n",
+      "price": "26",
+      "image": "Pictures/new-mx8phpfm-2026-12-04_08-36-32.png"
+    },
+    {
+      "id": "new-mx8pj4t2",
+      "sectionId": "fried",
+      "kind": "dish",
+      "en": "Shiromi Tempura",
+      "jp": "白身魚と大葉の天ぷら",
+      "desc": "White Fish Tempura\n",
+      "price": "12",
+      "image": "Pictures/new-mx8pj4t2-2026-12-04_08-33-14.png"
+    },
+    {
+      "id": "new-mx8ptg37",
+      "sectionId": "grilled",
+      "kind": "dish",
+      "en": "Kawahagi Shio-Yaki",
+      "jp": "塩焼きカワハギ",
+      "desc": "Salt Grilled Filefish (Whole Fish)",
+      "price": "25",
+      "image": "Pictures/new-mx8ptg37-2026-12-04_08-37-00.png"
+    }
+  ],
+  "order": {
+    "sashimi": [
+      "sashimi-mori",
+      "salmon-sashimi",
+      "hamachi-sashimi",
+      "maguro-nattou",
+      "butsu",
+      "yamakake",
+      "new-mvm573rp",
+      "new-mssq03ac",
+      "new-mw3bcxsj",
+      "new-mvus213s",
+      "new-mx8pdhnh",
+      "new-mtsfcjox",
+      "new-mtcnd5ur",
+      "new-muwfuw7y",
+      "new-mq0mk2n8",
+      "new-mr4o3hcu",
+      "new-mr0dsfcw",
+      "new-mv0plh0h",
+      "new-mu6p6wsv"
+    ],
+    "chinmi": [
+      "tako-wasa",
+      "shiokara",
+      "ume-kurage",
+      "yatcco",
+      "asazuke",
+      "ita-wasa",
+      "sausage",
+      "iburi-gakko",
+      "warabi-mochi",
+      "new-mwoonqe5"
+    ],
+    "grilled": [
+      "new-mtv9en41",
+      "new-muwfxn8q",
+      "new-mvardy79",
+      "new-mt879fhq",
+      "new-mx4gho4y",
+      "new-mt6mqy3g",
+      "new-mugpvpxn",
+      "new-mumfyz79",
+      "new-muqpi6ip",
+      "new-mugpvqzy",
+      "new-mtsfg9xq",
+      "new-mv0pnv6k",
+      "new-mtif665a",
+      "new-mu2f992u",
+      "new-mwvvq60m",
+      "new-mvuqegyp",
+      "new-mqah9g0p",
+      "new-mtv9i974",
+      "new-mweps8ze",
+      "new-mx8ptg37",
+      "new-mt877wus",
+      "new-mx8phpfm",
+      "ika-yaki",
+      "kabayaki",
+      "eihire",
+      "mentaiko-yaki",
+      "teba-yaki",
+      "new-mqja4b7b",
+      "new-mpqmpl6j",
+      "new-mrx9o9le",
+      "new-mqqdzbl7",
+      "new-mrx9oy3v",
+      "new-mvqif2qn",
+      "new-mtqzjja3",
+      "potato-cheese",
+      "yaki-nasu"
+    ],
+    "souzai": [
+      "daikon",
+      "niku-jaga",
+      "potato-salad",
+      "goya",
+      "age-nasu",
+      "tamago",
+      "buta-niniku",
+      "hijiki",
+      "ohitashi",
+      "new-mremn9b2",
+      "new-mqahru0y",
+      "new-mqqe9pkj",
+      "new-mqqeainv",
+      "new-mrd9fl5q",
+      "new-mremxgvb",
+      "new-mvjb01fm",
+      "new-mqah5vnp",
+      "new-mq0mxcpe",
+      "new-mvxhnsbw",
+      "new-mw0dpqjh"
+    ],
+    "fried": [
+      "new-mx8pj4t2",
+      "tori-kara",
+      "aji-fry",
+      "tako-age",
+      "kaki-fry",
+      "kani-croquette",
+      "new-mqqe0qbb",
+      "ebi-tempura",
+      "kawa-ebi",
+      "new-mt2nlxbt",
+      "lobster-maki"
+    ],
+    "favourites": [
+      "oden-mori",
+      "asari-butter",
+      "asari-mushi",
+      "beef-steak",
+      "buta-kimuchi",
+      "nira-moyashi",
+      "new-mx8pfowo",
+      "edamame",
+      "avocado-salad",
+      "yaki-soba"
+    ],
+    "sake": [
+      "sake-1",
+      "sake-7",
+      "sake-2",
+      "sake-3",
+      "sake-4",
+      "sake-5",
+      "sake-6",
+      "sake-8",
+      "sake-9",
+      "sake-10"
+    ]
+  }
+}
