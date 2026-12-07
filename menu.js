@@ -35,15 +35,10 @@ window.MENU = {
     // CHANGE THIS BEFORE GOING LIVE.
     password: '12345678',
 
-    // Optional: shared cloud sync so admin changes show on customer phones.
-    // Sign up free at https://jsonbin.io, create a private bin (content {}),
-    // then paste its Bin ID and your X-Master-Key here.
-    // If left blank, admin changes only apply on the admin's own device.
-    cloud: {
-      provider: 'jsonbin',          // 'jsonbin'  or  ''
-      jsonbinId: '6b162ca69ae09061bb9c965f',         // e.g. '659c1d7a266cfc3fde8b1234'
-      jsonbinKey: '$2a$10$IRdSbda44f9mAq.jYf5xHefqEWrNSjKdteCnNdaqap9ZHHBo7mrjq',        // X-Master-Key from your JSONBin account
-    },
+    // Menu state (hidden / edits / added items / order) is stored in
+    // state.json in this repo, saved through the Cloudflare Worker.
+    // JSONBin is no longer used.
+    cloud: { provider: '' },
   },
 
   // ── Menu sections ──────────────────────────────────────────
@@ -231,4 +226,4 @@ window.MENU = {
       ],
     },
   ],
-}; 
+};
