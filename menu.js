@@ -41,8 +41,8 @@ window.MENU = {
     // If left blank, admin changes only apply on the admin's own device.
     cloud: {
       provider: 'jsonbin',          // 'jsonbin'  or  ''
-      jsonbinId: '69f09f1a36566621a8ff40af',         // e.g. '659c1d7a266cfc3fde8b1234'
-      jsonbinKey: '$2a$10$ElK4qEGhl371YgofO1PcROxa0ZonQwGDP6gjwxuCtELyYxtV6lZs.',        // X-Master-Key from your JSONBin account
+      jsonbinId: '6b162ca69ae09061bb9c965f',         // e.g. '659c1d7a266cfc3fde8b1234'
+      jsonbinKey: '$2a$10$IRdSbda44f9mAq.jYf5xHefqEWrNSjKdteCnNdaqap9ZHHBo7mrjq',        // X-Master-Key from your JSONBin account
     },
   },
 
@@ -231,4 +231,4 @@ window.MENU = {
       ],
     },
   ],
-};
+}; 
