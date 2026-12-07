@@ -457,7 +457,7 @@
 <script src="menu.js"></script>
 <script>
 /* ─────────────────────────────────────────────────────────────
-   App state schema (stored in localStorage and JSONBin):
+   App state schema (stored in localStorage and state.json):
    {
      version: 2,
      hidden:    { '<itemId>': true, ... },           // hidden today
@@ -524,6 +524,18 @@ async function jsonbinFetch(url, opts) {
 }
 
 async function loadState() {
+  // 1. state.json in this repo (served by GitHub Pages — no request limits).
+  try {
+    const r = await fetch('state.json?t=' + Date.now(), { cache: 'no-store' });
+    if (r.ok) {
+      const state = normalizeState(await r.json());
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      return state;
+    }
+  } catch (e) {
+    console.warn('state.json fetch failed:', e);
+  }
+  // 2. Old JSONBin bin — only used until state.json exists.
   const c = MENU.admin.cloud;
   if (c && c.provider === 'jsonbin' && c.jsonbinId) {
     try {
@@ -539,6 +551,7 @@ async function loadState() {
       console.warn('Cloud fetch failed; falling back to local:', e);
     }
   }
+  // 3. Last copy this phone saw.
   try {
     return normalizeState(JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}'));
   } catch (e) {
