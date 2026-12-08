@@ -831,6 +831,26 @@
       "desc": "Salt Grilled Filefish (Whole Fish)",
       "price": "25",
       "image": "Pictures/new-mx8ptg37-2026-12-04_08-37-00.png"
+    },
+    {
+      "id": "new-mxegitel",
+      "sectionId": "grilled",
+      "kind": "dish",
+      "en": "Shishito Yaki",
+      "jp": "ししとう焼き",
+      "desc": "Grilled Green Pepper\n",
+      "price": "6",
+      "image": ""
+    },
+    {
+      "id": "new-mxegk2ea",
+      "sectionId": "fried",
+      "kind": "dish",
+      "en": "Kawahagi Karaage",
+      "jp": "カワハギ唐揚げ",
+      "desc": "Deep Fried Filefish (Whole Fish)\n",
+      "price": "20",
+      "image": ""
     }
   ],
   "order": {
@@ -901,6 +921,7 @@
       "new-mqqdzbl7",
       "new-mrx9oy3v",
       "new-mvqif2qn",
+      "new-mxegitel",
       "new-mtqzjja3",
       "potato-cheese",
       "yaki-nasu"
@@ -938,7 +959,8 @@
       "ebi-tempura",
       "kawa-ebi",
       "new-mt2nlxbt",
-      "lobster-maki"
+      "lobster-maki",
+      "new-mxegk2ea"
     ],
     "favourites": [
       "oden-mori",
