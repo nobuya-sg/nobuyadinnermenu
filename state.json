@@ -861,6 +861,16 @@
       "desc": "Light Grilled Isaki Sashimi\n",
       "price": "15",
       "image": ""
+    },
+    {
+      "id": "new-mxegna3f",
+      "sectionId": "grilled",
+      "kind": "dish",
+      "en": "Fuedai Shio-Yaki",
+      "jp": "くろほしふえ鯛塩焼き",
+      "desc": "Salt Grilled Snapper (Whole Fish)\n",
+      "price": "26",
+      "image": ""
     }
   ],
   "order": {
@@ -918,6 +928,7 @@
       "new-mqah9g0p",
       "new-mtv9i974",
       "new-mweps8ze",
+      "new-mxegna3f",
       "new-mx8ptg37",
       "new-mt877wus",
       "new-mx8phpfm",
