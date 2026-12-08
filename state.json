@@ -45,7 +45,6 @@
     "iburi-gakko": true,
     "new-mx4gho4y": true,
     "new-muwfxn8q": true,
-    "new-mt2nlxbt": true,
     "new-mx8pdhnh": true,
     "new-mx8pfowo": true,
     "new-mqah9g0p": true,
@@ -55,7 +54,8 @@
     "new-mx8phpfm": true,
     "new-mqja4b7b": true,
     "new-mpqmpl6j": true,
-    "potato-cheese": true
+    "potato-cheese": true,
+    "new-mx8pj4t2": true
   },
   "overrides": {
     "potato-cheese": {
@@ -449,7 +449,7 @@
       "en": "Shiromi Tempura",
       "jp": "白身魚と大葉の天ぷら",
       "desc": "White Fish Tempura\n",
-      "price": "9",
+      "price": "12",
       "image": "Pictures/new-mt2nlxbt-2026-10-24_02-53-23.png"
     },
     {
