@@ -35,7 +35,6 @@
     "new-mqah5vnp": true,
     "new-mvardy79": true,
     "new-mtv9en41": true,
-    "new-mweps8ze": true,
     "new-mumfyz79": true,
     "new-mv0pnv6k": true,
     "new-mwvvq60m": true,
@@ -47,16 +46,16 @@
     "new-mx4gho4y": true,
     "new-muwfxn8q": true,
     "new-mt2nlxbt": true,
-    "new-mw3bcxsj": true,
-    "new-mvus213s": true,
     "new-mx8pdhnh": true,
     "new-mx8pfowo": true,
-    "new-mugpvpxn": true,
     "new-mqah9g0p": true,
-    "new-mrx9o9le": true,
-    "new-mqqdzbl7": true,
-    "new-mrx9oy3v": true,
-    "new-mvjb01fm": true
+    "new-mvjb01fm": true,
+    "new-mtv9i974": true,
+    "new-mx8ptg37": true,
+    "new-mx8phpfm": true,
+    "new-mqja4b7b": true,
+    "new-mpqmpl6j": true,
+    "potato-cheese": true
   },
   "overrides": {
     "potato-cheese": {
@@ -580,7 +579,7 @@
       "en": "Isaki Shio-Yaki",
       "jp": "いさき塩焼き",
       "desc": "Salt Grilled Chicken Grunt (Whole Fish)\n",
-      "price": "24",
+      "price": "33",
       "image": "Pictures/new-mugpvpxn-2026-09-26_08-55-07.png"
     },
     {
@@ -750,7 +749,7 @@
       "en": "Takanohadai Yaki",
       "jp": "タカノハダイ塩焼き",
       "desc": "Salt Grilled Morwong (Whole Fish)\n",
-      "price": "32",
+      "price": "28",
       "image": "Pictures/new-mweps8ze-2026-11-21_08-26-01.png"
     },
     {
