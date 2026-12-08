@@ -851,6 +851,16 @@
       "desc": "Deep Fried Filefish (Whole Fish)\n",
       "price": "20",
       "image": ""
+    },
+    {
+      "id": "new-mxeglb7l",
+      "sectionId": "sashimi",
+      "kind": "dish",
+      "en": "Isaki Aburi",
+      "jp": "イサキの炙り",
+      "desc": "Light Grilled Isaki Sashimi\n",
+      "price": "15",
+      "image": ""
     }
   ],
   "order": {
@@ -865,6 +875,7 @@
       "new-mssq03ac",
       "new-mw3bcxsj",
       "new-mvus213s",
+      "new-mxeglb7l",
       "new-mx8pdhnh",
       "new-mtsfcjox",
       "new-mtcnd5ur",
