@@ -56,7 +56,10 @@
     "new-mpqmpl6j": true,
     "potato-cheese": true,
     "new-mx8pj4t2": true,
-    "gyuu-suji-gohan": true
+    "gyuu-suji-gohan": true,
+    "mentaiko-yaki": true,
+    "new-mqqdzbl7": true,
+    "new-mrx9o9le": true
   },
   "overrides": {
     "potato-cheese": {
@@ -841,7 +844,7 @@
       "jp": "ししとう焼き",
       "desc": "Grilled Green Pepper\n",
       "price": "6",
-      "image": ""
+      "image": "Pictures/new-mxegitel-2026-12-09_08-23-04.png"
     },
     {
       "id": "new-mxegk2ea",
@@ -861,7 +864,7 @@
       "jp": "イサキの炙り",
       "desc": "Light Grilled Isaki Sashimi\n",
       "price": "15",
-      "image": ""
+      "image": "Pictures/new-mxeglb7l-2026-12-09_08-21-34.png"
     },
     {
       "id": "new-mxegna3f",
@@ -872,6 +875,16 @@
       "desc": "Salt Grilled Snapper (Whole Fish)\n",
       "price": "26",
       "image": "Pictures/new-mxegna3f-2026-12-08_09-35-34.png"
+    },
+    {
+      "id": "new-mxfv2jl5",
+      "sectionId": "fried",
+      "kind": "dish",
+      "en": "Corn Tempura ",
+      "jp": "",
+      "desc": "White Corn Kombu Salt and Butter ",
+      "price": "9",
+      "image": ""
     }
   ],
   "order": {
@@ -983,7 +996,8 @@
       "kawa-ebi",
       "new-mt2nlxbt",
       "lobster-maki",
-      "new-mxegk2ea"
+      "new-mxegk2ea",
+      "new-mxfv2jl5"
     ],
     "favourites": [
       "oden-mori",
