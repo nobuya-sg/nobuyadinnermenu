@@ -48,18 +48,17 @@
     "new-mx8pdhnh": true,
     "new-mx8pfowo": true,
     "new-mqah9g0p": true,
-    "new-mvjb01fm": true,
     "new-mtv9i974": true,
     "new-mx8ptg37": true,
     "new-mx8phpfm": true,
     "new-mqja4b7b": true,
     "new-mpqmpl6j": true,
     "potato-cheese": true,
-    "new-mx8pj4t2": true,
     "gyuu-suji-gohan": true,
     "mentaiko-yaki": true,
     "new-mqqdzbl7": true,
-    "new-mrx9o9le": true
+    "new-mrx9o9le": true,
+    "new-mx8pj4t2": true
   },
   "overrides": {
     "potato-cheese": {
@@ -881,9 +880,19 @@
       "sectionId": "fried",
       "kind": "dish",
       "en": "Corn Tempura ",
-      "jp": "",
+      "jp": "とうもろこしの天ぷら",
       "desc": "White Corn Kombu Salt and Butter ",
       "price": "9",
+      "image": ""
+    },
+    {
+      "id": "new-mxfwc3g8",
+      "sectionId": "grilled",
+      "kind": "dish",
+      "en": "Tori Niniku Yaki",
+      "jp": "鶏にんにく焼き",
+      "desc": "Salt Grilled Chicken Thigh with Garlic\n",
+      "price": "5",
       "image": ""
     }
   ],
@@ -960,7 +969,8 @@
       "new-mxegitel",
       "new-mtqzjja3",
       "potato-cheese",
-      "yaki-nasu"
+      "yaki-nasu",
+      "new-mxfwc3g8"
     ],
     "souzai": [
       "daikon",
