@@ -45,7 +45,6 @@
     "iburi-gakko": true,
     "new-mx4gho4y": true,
     "new-muwfxn8q": true,
-    "new-mx8pdhnh": true,
     "new-mx8pfowo": true,
     "new-mqah9g0p": true,
     "new-mtv9i974": true,
@@ -53,12 +52,19 @@
     "new-mx8phpfm": true,
     "new-mqja4b7b": true,
     "new-mpqmpl6j": true,
-    "potato-cheese": true,
     "gyuu-suji-gohan": true,
     "mentaiko-yaki": true,
     "new-mqqdzbl7": true,
     "new-mrx9o9le": true,
-    "new-mx8pj4t2": true
+    "new-mx8pj4t2": true,
+    "new-mvus213s": true,
+    "new-mxeglb7l": true,
+    "new-mt2nlxbt": true,
+    "new-mxegk2ea": true,
+    "new-mw3bcxsj": true,
+    "new-mugpvpxn": true,
+    "new-mxegitel": true,
+    "new-mrx9oy3v": true
   },
   "overrides": {
     "potato-cheese": {
@@ -894,6 +900,16 @@
       "desc": "Salt Grilled Chicken Thigh with Garlic\n",
       "price": "5",
       "image": "Pictures/new-mxfwc3g8-2026-12-09_09-59-21.png"
+    },
+    {
+      "id": "new-mxhbbyij",
+      "sectionId": "fried",
+      "kind": "dish",
+      "en": "Shirako Tempura",
+      "jp": "白子天ぷら",
+      "desc": "Cod Milt Tempura",
+      "price": "16",
+      "image": "Pictures/new-mw3bcxsj-2026-11-21_08-24-25.png"
     }
   ],
   "order": {
@@ -1007,7 +1023,8 @@
       "new-mt2nlxbt",
       "lobster-maki",
       "new-mxegk2ea",
-      "new-mxfv2jl5"
+      "new-mxfv2jl5",
+      "new-mxhbbyij"
     ],
     "favourites": [
       "oden-mori",
