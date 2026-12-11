@@ -42,16 +42,13 @@
     "new-mtqzjja3": true,
     "iburi-gakko": true,
     "new-mx4gho4y": true,
-    "new-mx8pfowo": true,
     "new-mtv9i974": true,
     "new-mx8phpfm": true,
     "new-mpqmpl6j": true,
     "new-mx8pj4t2": true,
-    "new-mvus213s": true,
     "new-mxeglb7l": true,
     "new-mt2nlxbt": true,
     "new-mxegk2ea": true,
-    "new-mw3bcxsj": true,
     "new-mugpvpxn": true,
     "new-mwvvq60m": true,
     "new-mxegna3f": true,
@@ -60,7 +57,9 @@
     "potato-cheese": true,
     "new-mvjb01fm": true,
     "new-mqqeainv": true,
-    "new-mqqe9pkj": true
+    "new-mqqe9pkj": true,
+    "hijiki": true,
+    "avocado-salad": true
   },
   "overrides": {
     "potato-cheese": {
@@ -738,16 +737,6 @@
       "image": "Pictures/new-mw0dpqjh-2026-11-03_07-47-57.png"
     },
     {
-      "id": "new-mw3bcxsj",
-      "sectionId": "sashimi",
-      "kind": "dish",
-      "en": "Shirako Tempura",
-      "jp": "白子天ぷら",
-      "desc": "Cod Milt Tempura\n",
-      "price": "16",
-      "image": "Pictures/new-mw3bcxsj-2026-11-21_08-24-25.png"
-    },
-    {
       "id": "new-mweps8ze",
       "sectionId": "grilled",
       "kind": "dish",
@@ -918,7 +907,6 @@
       "yamakake",
       "new-mvm573rp",
       "new-mssq03ac",
-      "new-mw3bcxsj",
       "new-mvus213s",
       "new-mxeglb7l",
       "new-mx8pdhnh",
