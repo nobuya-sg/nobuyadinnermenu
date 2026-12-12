@@ -53,13 +53,17 @@
     "new-mwvvq60m": true,
     "new-mxegna3f": true,
     "new-mweps8ze": true,
-    "new-mqja4b7b": true,
-    "potato-cheese": true,
     "new-mvjb01fm": true,
     "new-mqqeainv": true,
     "new-mqqe9pkj": true,
-    "hijiki": true,
-    "avocado-salad": true
+    "new-mx8pdhnh": true,
+    "warabi-mochi": true,
+    "new-mx8pfowo": true,
+    "new-mqah9g0p": true,
+    "new-mrx9o9le": true,
+    "new-mqqdzbl7": true,
+    "new-mxegitel": true,
+    "new-mxfwc3g8": true
   },
   "overrides": {
     "potato-cheese": {
@@ -895,6 +899,16 @@
       "desc": "Cod Milt Tempura",
       "price": "16",
       "image": "Pictures/new-mw3bcxsj-2026-11-21_08-24-25.png"
+    },
+    {
+      "id": "new-mxk6ilzg",
+      "sectionId": "grilled",
+      "kind": "dish",
+      "en": "Buta Kushiyaki",
+      "jp": "豚バラ串焼き",
+      "desc": "Skewered Sous Vide Pork Belly\n",
+      "price": "5",
+      "image": ""
     }
   ],
   "order": {
@@ -970,7 +984,8 @@
       "new-mtqzjja3",
       "potato-cheese",
       "yaki-nasu",
-      "new-mxfwc3g8"
+      "new-mxfwc3g8",
+      "new-mxk6ilzg"
     ],
     "souzai": [
       "daikon",
