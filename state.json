@@ -65,7 +65,10 @@
     "new-mxegitel": true,
     "new-mxfwc3g8": true,
     "new-mvus213s": true,
-    "new-mrx9oy3v": true
+    "new-mrx9oy3v": true,
+    "new-muwfxn8q": true,
+    "new-mugpvqzy": true,
+    "sake-3": true
   },
   "overrides": {
     "potato-cheese": {
@@ -908,7 +911,7 @@
       "kind": "dish",
       "en": "Buta Kushiyaki",
       "jp": "豚バラ串焼き",
-      "desc": "Skewered Sous Vide Pork Belly\n",
+      "desc": "Pork Belly slices and King Oyster mushrooms\n",
       "price": "5",
       "image": "Pictures/new-mxk6ilzg-2026-12-12_14-37-59.png"
     }
