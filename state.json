@@ -916,6 +916,16 @@
       "desc": "Bacon Slices and Enoki Mushroom\n",
       "price": "5",
       "image": ""
+    },
+    {
+      "id": "new-mxogyf9i",
+      "sectionId": "grilled",
+      "kind": "dish",
+      "en": "HIGESORIDAI YAKI",
+      "jp": "ヒゲソリダイ焼き",
+      "desc": "Salt Grilled Black Grunt Fish  (Whole Fish)\n",
+      "price": "28",
+      "image": ""
     }
   ],
   "order": {
@@ -973,6 +983,7 @@
       "new-mtv9i974",
       "new-mweps8ze",
       "new-mxegna3f",
+      "new-mxogyf9i",
       "new-mx8ptg37",
       "new-mt877wus",
       "new-mx8phpfm",
