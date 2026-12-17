@@ -3,7 +3,6 @@
   "hidden": {
     "sake-10": true,
     "sake-9": true,
-    "sake-8": true,
     "yaki-soba": true,
     "new-mremxgvb": true,
     "yaki-nasu": true,
@@ -19,7 +18,6 @@
     "new-mt6mqy3g": true,
     "new-mtif665a": true,
     "new-mv0plh0h": true,
-    "new-mrd9fl5q": true,
     "new-mr4o3hcu": true,
     "lobster-maki": true,
     "new-mr0dsfcw": true,
@@ -49,22 +47,24 @@
     "new-mugpvpxn": true,
     "new-mwvvq60m": true,
     "new-mxegna3f": true,
-    "new-mx8pdhnh": true,
     "new-mx8pfowo": true,
     "new-mxfwc3g8": true,
     "new-muwfxn8q": true,
     "new-mugpvqzy": true,
     "sake-3": true,
     "new-mx8ptg37": true,
-    "new-mpqmpl6j": true,
-    "new-mqja4b7b": true,
     "new-mtqzjja3": true,
-    "potato-cheese": true,
     "new-mqah9g0p": true,
     "mentaiko-yaki": true,
     "new-mqqdzbl7": true,
     "new-mxk6ilzg": true,
-    "new-mvjb01fm": true
+    "new-mvus213s": true,
+    "new-mxhbbyij": true,
+    "new-mv0pnv6k": true,
+    "new-mxogyf9i": true,
+    "new-mrx9o9le": true,
+    "new-mrx9oy3v": true,
+    "sake-2": true
   },
   "overrides": {
     "potato-cheese": {
@@ -259,6 +259,29 @@
     },
     "ocha-zuke": {
       "price": "9"
+    },
+    "sake-8": {
+      "en": "SANSHORAKU YAMAHAI",
+      "jp": "三笑楽　山廃純米・　富山",
+      "desc": "Junmai・RPR 65%・Toyama・SMV +4・Gohyakumangoku",
+      "prices": [
+        {
+          "size": "120ml",
+          "price": "20"
+        },
+        {
+          "size": "180ml",
+          "price": "30"
+        },
+        {
+          "size": "360ml",
+          "price": "55"
+        },
+        {
+          "size": "720ml",
+          "price": "98"
+        }
+      ]
     }
   },
   "added": [
@@ -915,7 +938,7 @@
       "id": "new-mxogx46j",
       "sectionId": "grilled",
       "kind": "dish",
-      "en": "Buta Enoki Yaki",
+      "en": "Bacon Enoki Yaki",
       "jp": "豚えのき焼き",
       "desc": "Bacon Slices and Enoki Mushroom\n",
       "price": "5",
@@ -1062,13 +1085,13 @@
     ],
     "sake": [
       "sake-1",
+      "sake-8",
       "sake-7",
       "sake-2",
       "sake-3",
       "sake-4",
       "sake-5",
       "sake-6",
-      "sake-8",
       "sake-9",
       "sake-10"
     ]
