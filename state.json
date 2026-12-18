@@ -608,7 +608,7 @@
       "en": "Isaki Shio-Yaki",
       "jp": "いさき塩焼き",
       "desc": "Salt Grilled Chicken Grunt (Whole Fish)\n",
-      "price": "33",
+      "price": "27",
       "image": "Pictures/new-mugpvpxn-2026-09-26_08-55-07.png"
     },
     {
@@ -725,10 +725,10 @@
       "id": "new-mvuqegyp",
       "sectionId": "grilled",
       "kind": "dish",
-      "en": "Shima Zoi Shio-Yaki",
+      "en": "Shima Soi Shio-Yaki",
       "jp": "しまぞい",
       "desc": "Salt Grilled Threestripe Rockfish\n",
-      "price": "28",
+      "price": "26",
       "image": "Pictures/new-mvuqegyp-2026-10-30_09-40-43.png"
     },
     {
@@ -956,8 +956,8 @@
       "sectionId": "grilled",
       "kind": "dish",
       "en": "Kumasu Shio-Yaki ",
-      "jp": "",
-      "desc": "",
+      "jp": "クマスの塩焼き",
+      "desc": "Salt Griiled Barracuda Fish (Whole)\n",
       "price": "28",
       "image": ""
     }
