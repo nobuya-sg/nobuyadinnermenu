@@ -950,6 +950,16 @@
       "desc": "Salt Grilled Black Grunt Fish  (Whole Fish)\n",
       "price": "28",
       "image": "Pictures/new-mxogyf9i-2026-12-15_09-22-01.png"
+    },
+    {
+      "id": "new-mxsnowxu",
+      "sectionId": "grilled",
+      "kind": "dish",
+      "en": "Kumasu Shio-Yaki ",
+      "jp": "",
+      "desc": "",
+      "price": "28",
+      "image": ""
     }
   ],
   "order": {
@@ -1028,7 +1038,8 @@
       "yaki-nasu",
       "new-mxfwc3g8",
       "new-mxk6ilzg",
-      "new-mxogx46j"
+      "new-mxogx46j",
+      "new-mxsnowxu"
     ],
     "souzai": [
       "daikon",
