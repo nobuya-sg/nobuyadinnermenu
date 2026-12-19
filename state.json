@@ -64,7 +64,8 @@
     "new-mqja4b7b": true,
     "new-mrx9o9le": true,
     "new-mqqdzbl7": true,
-    "new-mugpvpxn": true
+    "new-mugpvpxn": true,
+    "new-mrd9fl5q": true
   },
   "overrides": {
     "potato-cheese": {
@@ -964,6 +965,28 @@
       "desc": "Salt Griiled Barracuda Fish (Whole)\n",
       "price": "28",
       "image": "Pictures/new-mxsnowxu-2026-12-18_10-13-39.png"
+    },
+    {
+      "id": "new-mxu5cs4e",
+      "sectionId": "drinks",
+      "kind": "drink",
+      "en": "Melon Cream Soda",
+      "jp": "メロンクリームソーダ",
+      "desc": "",
+      "price": "6",
+      "sizes": "",
+      "category": "Non-Alcoholic"
+    },
+    {
+      "id": "new-mxu5dt0t",
+      "sectionId": "drinks",
+      "kind": "drink",
+      "en": "Melon HI",
+      "jp": "ウーロンハイ",
+      "desc": "",
+      "price": "11",
+      "sizes": "",
+      "category": "Alcoholic"
     }
   ],
   "order": {
@@ -1106,6 +1129,25 @@
       "sake-6",
       "sake-9",
       "sake-10"
+    ],
+    "drinks": [
+      "sapporo-draft",
+      "sapporo-black",
+      "half-half",
+      "shouchu",
+      "yuzu-hi",
+      "chuu-hi",
+      "oolong-hi",
+      "new-mxu5dt0t",
+      "umeshu-soda",
+      "hiball",
+      "hot-sake",
+      "coke-zero",
+      "lemonade",
+      "new-mxu5cs4e",
+      "calpis",
+      "coke",
+      "tea"
     ]
   }
 }
