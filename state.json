@@ -30,7 +30,6 @@
     "new-muqpi6ip": true,
     "new-mqah5vnp": true,
     "new-mvardy79": true,
-    "new-mtv9en41": true,
     "new-mumfyz79": true,
     "new-mwoonqe5": true,
     "new-mremn9b2": true,
@@ -46,25 +45,20 @@
     "new-muwfxn8q": true,
     "new-mugpvqzy": true,
     "sake-3": true,
-    "new-mx8ptg37": true,
     "new-mxk6ilzg": true,
     "new-mv0pnv6k": true,
     "new-mxogyf9i": true,
     "sake-2": true,
     "new-mweps8ze": true,
-    "new-mvjb01fm": true,
-    "new-mrx9o9le": true,
-    "new-mqqdzbl7": true,
     "new-mugpvpxn": true,
     "new-mrd9fl5q": true,
-    "new-mvus213s": true,
     "new-mx8pdhnh": true,
     "new-mx8pfowo": true,
     "new-mvuqegyp": true,
-    "new-mxsnowxu": true,
-    "new-mrx9oy3v": true,
     "new-mxfwc3g8": true,
-    "new-mqahru0y": true
+    "new-mqahru0y": true,
+    "new-mtqzjja3": true,
+    "potato-cheese": true
   },
   "overrides": {
     "potato-cheese": {
@@ -852,7 +846,7 @@
       "en": "Kawahagi Shio-Yaki",
       "jp": "塩焼きカワハギ",
       "desc": "Salt Grilled Filefish (Whole Fish)",
-      "price": "26",
+      "price": "25",
       "image": "Pictures/new-mx8ptg37-2026-12-04_08-37-00.png"
     },
     {
