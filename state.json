@@ -39,7 +39,6 @@
     "new-mx8pj4t2": true,
     "new-mxeglb7l": true,
     "new-mt2nlxbt": true,
-    "new-mxegk2ea": true,
     "new-mwvvq60m": true,
     "new-mxegna3f": true,
     "new-muwfxn8q": true,
@@ -55,10 +54,13 @@
     "new-mx8pdhnh": true,
     "new-mx8pfowo": true,
     "new-mvuqegyp": true,
-    "new-mxfwc3g8": true,
     "new-mqahru0y": true,
     "new-mtqzjja3": true,
-    "potato-cheese": true
+    "potato-cheese": true,
+    "mentaiko-yaki": true,
+    "new-mqja4b7b": true,
+    "new-mqqdzbl7": true,
+    "new-mvjb01fm": true
   },
   "overrides": {
     "potato-cheese": {
@@ -866,7 +868,7 @@
       "en": "Kawahagi Karaage",
       "jp": "カワハギ唐揚げ",
       "desc": "Deep Fried Filefish (Whole Fish)\n",
-      "price": "20",
+      "price": "24",
       "image": ""
     },
     {
