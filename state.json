@@ -38,7 +38,6 @@
     "new-mx8phpfm": true,
     "new-mx8pj4t2": true,
     "new-mxeglb7l": true,
-    "new-mt2nlxbt": true,
     "new-mwvvq60m": true,
     "new-mxegna3f": true,
     "new-muwfxn8q": true,
@@ -56,16 +55,19 @@
     "new-mqahru0y": true,
     "new-mtqzjja3": true,
     "potato-cheese": true,
-    "mentaiko-yaki": true,
     "new-mqja4b7b": true,
     "new-mqqdzbl7": true,
     "new-mvjb01fm": true,
-    "new-mvus213s": true,
-    "avocado-salad": true,
     "new-mpqmpl6j": true,
     "new-mxfwc3g8": true,
-    "new-mxogx46j": true,
-    "hijiki": true
+    "new-mx8pfowo": true,
+    "new-mxegk2ea": true,
+    "new-mxfv2jl5": true,
+    "new-mx8ptg37": true,
+    "new-mrx9o9le": true,
+    "new-mrx9oy3v": true,
+    "new-mqqe9pkj": true,
+    "new-mqqeainv": true
   },
   "overrides": {
     "potato-cheese": {
@@ -483,7 +485,7 @@
       "en": "Shiromi Tempura",
       "jp": "白身魚と大葉の天ぷら",
       "desc": "White Fish Tempura\n",
-      "price": "12",
+      "price": "9",
       "image": "Pictures/new-mt2nlxbt-2026-10-24_02-53-23.png"
     },
     {
@@ -987,6 +989,16 @@
       "price": "11",
       "sizes": "",
       "category": "Alcoholic"
+    },
+    {
+      "id": "new-my47nynw",
+      "sectionId": "grilled",
+      "kind": "dish",
+      "en": "Ojisan Shio-Yaki",
+      "jp": "オジサンの塩焼き",
+      "desc": "Salt Grilled Goatfish (Whole Fish)\n",
+      "price": "30",
+      "image": ""
     }
   ],
   "order": {
@@ -1048,6 +1060,7 @@
       "new-mx8ptg37",
       "new-mt877wus",
       "new-mx8phpfm",
+      "new-my47nynw",
       "ika-yaki",
       "kabayaki",
       "eihire",
