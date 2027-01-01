@@ -996,6 +996,16 @@
       "desc": "Salt Grilled Goatfish (Whole Fish)\n",
       "price": "30",
       "image": "Pictures/new-my47nynw-2026-12-26_09-27-12.png"
+    },
+    {
+      "id": "new-mycnrt7j",
+      "sectionId": "sashimi",
+      "kind": "dish",
+      "en": "Salmon Gravlex",
+      "jp": "",
+      "desc": "Salmon Gravlex with Cream cheeses crackers",
+      "price": "16",
+      "image": ""
     }
   ],
   "order": {
@@ -1018,7 +1028,8 @@
       "new-mr4o3hcu",
       "new-mr0dsfcw",
       "new-mv0plh0h",
-      "new-mu6p6wsv"
+      "new-mu6p6wsv",
+      "new-mycnrt7j"
     ],
     "chinmi": [
       "tako-wasa",
