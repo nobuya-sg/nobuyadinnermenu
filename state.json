@@ -1007,6 +1007,16 @@
       "desc": "Salmon Gravlax with Cream Cheese Cracker",
       "price": "15",
       "image": "Pictures/new-mycnrt7j-2027-01-01_07-43-37.png"
+    },
+    {
+      "id": "new-mye52wfk",
+      "sectionId": "grilled",
+      "kind": "dish",
+      "en": "Yaki Mochi",
+      "jp": "焼き餅",
+      "desc": "Grilled Japanese Rice Cake\n",
+      "price": "6",
+      "image": ""
     }
   ],
   "order": {
@@ -1086,7 +1096,8 @@
       "yaki-nasu",
       "new-mxfwc3g8",
       "new-mxk6ilzg",
-      "new-mxogx46j"
+      "new-mxogx46j",
+      "new-mye52wfk"
     ],
     "souzai": [
       "daikon",
