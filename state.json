@@ -23,18 +23,15 @@
     "new-mvxhnsbw": true,
     "new-mw0dpqjh": true,
     "new-mq0mxcpe": true,
-    "new-mvm573rp": true,
     "new-mt877wus": true,
     "new-muqpi6ip": true,
     "new-mqah5vnp": true,
     "new-mvardy79": true,
     "new-mumfyz79": true,
-    "new-mwoonqe5": true,
     "new-mremn9b2": true,
     "new-mx4gho4y": true,
     "new-mtv9i974": true,
     "new-mx8phpfm": true,
-    "new-mx8pj4t2": true,
     "new-mxeglb7l": true,
     "new-mwvvq60m": true,
     "new-mxegna3f": true,
@@ -52,8 +49,6 @@
     "new-mqahru0y": true,
     "new-mtqzjja3": true,
     "potato-cheese": true,
-    "new-mqja4b7b": true,
-    "new-mxegk2ea": true,
     "new-mx8ptg37": true,
     "new-mt2nlxbt": true,
     "new-mvus213s": true,
@@ -61,18 +56,15 @@
     "new-mqah9g0p": true,
     "new-mxhbbyij": true,
     "new-mt879fhq": true,
-    "new-mpqmpl6j": true,
     "new-muwfuw7y": true,
     "new-mxogx46j": true,
     "avocado-salad": true,
     "new-muwfxn8q": true,
-    "new-mrx9o9le": true,
-    "new-mqqdzbl7": true,
-    "new-mrx9oy3v": true,
-    "hijiki": true,
     "new-mqqe9pkj": true,
     "new-mqqeainv": true,
-    "new-mvjb01fm": true
+    "new-mvjb01fm": true,
+    "new-mtv9en41": true,
+    "new-mxsnowxu": true
   },
   "overrides": {
     "potato-cheese": {
@@ -259,7 +251,7 @@
       "price": "19"
     },
     "shouchu": {
-      "price": "10 ",
+      "price": "11",
       "sizes": "Glass"
     },
     "una-juu": {
@@ -291,6 +283,27 @@
         }
       ],
       "image": "Pictures/sake-8-2026-12-17_09-51-10.png"
+    },
+    "sapporo-draft": {
+      "price": "9 / 11"
+    },
+    "sapporo-black": {
+      "price": "9 / 11"
+    },
+    "half-half": {
+      "price": "9 / 11"
+    },
+    "yuzu-hi": {
+      "price": "11"
+    },
+    "chuu-hi": {
+      "price": "11"
+    },
+    "oolong-hi": {
+      "price": "11"
+    },
+    "umeshu-soda": {
+      "price": "11"
     }
   },
   "added": [
@@ -714,16 +727,6 @@
       "image": "Pictures/new-mvjb01fm-2026-11-19_08-56-14.png"
     },
     {
-      "id": "new-mvm573rp",
-      "sectionId": "sashimi",
-      "kind": "dish",
-      "en": "Goma Tofu",
-      "jp": "胡麻豆腐",
-      "desc": "Handmade Sesame Curd\n",
-      "price": "8",
-      "image": "Pictures/new-mvm573rp-2026-10-24_08-46-29.png"
-    },
-    {
       "id": "new-mvqif2qn",
       "sectionId": "grilled",
       "kind": "dish",
@@ -784,16 +787,6 @@
       "image": "Pictures/new-mweps8ze-2026-11-21_08-26-01.png"
     },
     {
-      "id": "new-mwoonqe5",
-      "sectionId": "chinmi",
-      "kind": "dish",
-      "en": "Horenso Gomaae",
-      "jp": "ほうれん草の胡麻和え",
-      "desc": "Spinach with Sesame Miso sauce\n*contains peanuts",
-      "price": "8",
-      "image": "Pictures/new-mwoonqe5-2026-11-20_08-09-06.png"
-    },
-    {
       "id": "new-mwvvq60m",
       "sectionId": "grilled",
       "kind": "dish",
@@ -847,10 +840,10 @@
       "id": "new-mx8pj4t2",
       "sectionId": "fried",
       "kind": "dish",
-      "en": "Shiromi Tempura (5PCS)",
+      "en": "Shiromi Tempura",
       "jp": "白身魚と大葉の天ぷら",
-      "desc": "White Fish Tempura\n",
-      "price": "12",
+      "desc": "White Fish Shiso Tempura\n",
+      "price": "14",
       "image": "Pictures/new-mx8pj4t2-2026-12-04_08-33-14.png"
     },
     {
@@ -877,10 +870,10 @@
       "id": "new-mxegk2ea",
       "sectionId": "fried",
       "kind": "dish",
-      "en": "Kawahagi Karaage",
-      "jp": "カワハギ唐揚げ",
-      "desc": "Deep Fried Filefish (Whole Fish)\n",
-      "price": "24",
+      "en": "Kamasu Age",
+      "jp": "かますの唐揚げ",
+      "desc": "Deep-Fried Barracuda (Whole Fish)\n\n",
+      "price": "20",
       "image": ""
     },
     {
@@ -1024,7 +1017,6 @@
       "maguro-nattou",
       "butsu",
       "yamakake",
-      "new-mvm573rp",
       "new-mssq03ac",
       "new-mvus213s",
       "new-mxeglb7l",
@@ -1048,8 +1040,7 @@
       "ita-wasa",
       "sausage",
       "iburi-gakko",
-      "warabi-mochi",
-      "new-mwoonqe5"
+      "warabi-mochi"
     ],
     "grilled": [
       "new-mtv9en41",
